@@ -1,5 +1,3 @@
-### About
-
 Organon is a program that focuses on automating the download, installation and compilation of pentest tools from source. The only goal is to make easier the processes aforementioned (download, installation, compilation) of tools which are commonly boring to configurate and execute. As you may have thought, this tool is intended to beginners, the ones that doesn't understand a lot about linux environment and its configurations.
 
 ### Requirements
